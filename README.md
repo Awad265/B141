@@ -1,4 +1,4 @@
-# B141 Data Mining: Customer Value, Churn and Product Affinity
+# B141 Data Mining
 
 Individual project for B141 Data Mining. Dataset: **Online Retail II**, UCI Machine Learning Repository ([https\://archive.ics.uci.edu/dataset/502/online+retail+ii](https://archive.ics.uci.edu/dataset/502/online+retail+ii), CC BY 4.0). Real transactions of a UK online gift-ware retailer, 01 Dec 2009 to 09 Dec 2011\.
 
