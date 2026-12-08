@@ -7,7 +7,7 @@ Individual project for B141 Data Mining. Dataset: **Online Retail II**, UCI Mach
 
 | Path | Content |
 | :---- | :---- |
-| `B141_Data_Mining.ipynb` | Full pipeline with outputs (objective, cleaning, EDA, mining tasks, evaluation) |
+| `B141.ipynb` | Full pipeline with outputs (objective, cleaning, EDA, mining tasks, evaluation) |
 | `figures/` | Figures produced by the notebook (the report uses 9 of the 11 files) |
 | `requirements.txt` | Python packages |
 
